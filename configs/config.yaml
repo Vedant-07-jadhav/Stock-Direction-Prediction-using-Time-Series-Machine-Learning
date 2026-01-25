@@ -1,0 +1,25 @@
+# Data paths
+data:
+  raw: "data/raw/"
+  processed: "data/processed/"
+  external: "data/external/"
+
+# Model parameters
+models:
+  random_seed: 42
+  test_size: 0.2
+
+# Feature engineering
+features:
+  lookback_periods: [1, 5, 10]
+  volatility_windows: [5, 10]
+
+# Evaluation
+evaluation:
+  cv_folds: 6
+  metrics: ["roc_auc", "accuracy", "precision", "recall"]
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

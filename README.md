@@ -194,15 +194,32 @@ Std Dev     : 0.038
 
 ```
 stock-direction-ml/
-│
-├── data/            # Raw and processed datasets
-├── notebooks/       # EDA, feature engineering, experiments
-├── src/             # Reusable ML pipeline logic
-│   ├── features.py
-│   ├── split.py
-│   ├── models.py
-│   └── evaluation.py
-├── README.md
+ │
+ ├── data/            # Data files
+ │   ├── raw/         # Raw datasets (TSLA.csv)
+ │   ├── processed/   # Processed datasets (processed_data.csv)
+ │   └── external/    # External data sources
+ ├── notebooks/       # Jupyter notebooks for exploration
+ │   ├── 01_data_exploration.ipynb
+ │   ├── 02_feature_engineering.ipynb
+ │   └── 03_modeling.ipynb
+ ├── src/             # Reusable ML pipeline logic
+ │   ├── __init__.py
+ │   ├── features.py  # Feature engineering functions
+ │   ├── split.py     # Time-based data splitting
+ │   ├── models.py    # Model definitions
+ │   └── evaluation.py # Evaluation metrics
+ ├── configs/         # Configuration files
+ │   └── config.yaml  # Project configuration
+ ├── tests/           # Unit tests
+ ├── scripts/         # Utility scripts
+ ├── models/          # Trained model checkpoints
+ ├── outputs/         # Experiment outputs and results
+ ├── logs/            # Log files
+ ├── docs/            # Documentation
+ ├── requirements.txt # Python dependencies
+ ├── .gitignore       # Git ignore file
+ └── README.md        # This file
 ```
 
 
